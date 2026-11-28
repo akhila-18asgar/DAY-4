@@ -1,4 +1,4 @@
-E-commerce Shopping Website 🛍️
+E-commerce Shopping Website 
 
 A web-based shopping interface developed using Angular. The project demonstrates how product information can be displayed through API integration, allowing users to browse products and explore their details through an interactive interface.
 
