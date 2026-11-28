@@ -1,59 +1,66 @@
-# Project
+E-commerce Shopping Website 🛍️
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.2.
+A web-based shopping interface developed using Angular. The project demonstrates how product information can be displayed through API integration, allowing users to browse products and explore their details through an interactive interface.
 
-## Development server
+Features
 
-To start a local development server, run:
+- Product Listings: Displays products in an organized card-based layout using data retrieved from an API.
+- Product Details: Clicking on a product opens a detailed view with information such as its image, description and price.
+- Wishlist Option: Includes a wishlist option in the product interface.
+- Add to Cart Option: Provides an add-to-cart option as part of the shopping interface.
+- Interactive Navigation: Allows users to move between product listings and individual product-detail pages.
 
-```bash
-ng serve
-```
+Technologies Used
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular
+- TypeScript
+- HTML
+- CSS
+- API Integration
 
-## Code scaffolding
+Getting Started
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Follow these steps to run the project locally.
 
-```bash
-ng generate component component-name
-```
+Prerequisites
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- Node.js
+- npm
+- Angular CLI
 
-```bash
-ng generate --help
-```
+Installation
 
-## Building
+1. Clone the repository:
+   
+   git clone https://github.com/akhila-18asgar/DAY-4.git
 
-To build the project run:
+2. Navigate to the project directory:
+   
+   cd DAY-4
 
-```bash
-ng build
-```
+3. Install the dependencies:
+   
+   npm install
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+4. Start the development server:
+   
+   ng serve
 
-## Running unit tests
+5. Open your browser and navigate to:
+   
+   http://localhost:4200/
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+The application will automatically reload when changes are made to the source files.
 
-```bash
-ng test
-```
+Future Improvements
 
-## Running end-to-end tests
+- Implement complete wishlist functionality.
+- Enable adding and removing products from the shopping cart.
+- Add quantity management and checkout functionality.
+- Improve the overall shopping experience with additional features.
 
-For end-to-end (e2e) testing, run:
+Author
 
-```bash
-ng e2e
-```
+Akhila M A
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+"GitHub Profile" (https://github.com/akhila-18asgar)
