@@ -52,13 +52,6 @@ Installation
 
 The application will automatically reload when changes are made to the source files.
 
-Future Improvements
-
-- Implement complete wishlist functionality.
-- Enable adding and removing products from the shopping cart.
-- Add quantity management and checkout functionality.
-- Improve the overall shopping experience with additional features.
-
 Author
 
 Akhila M A
